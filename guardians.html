@@ -49,14 +49,14 @@
     .header{
       position:sticky;
       top:0;
-      z-index:30;
+      z-index:100;
       backdrop-filter:blur(12px);
-      background:rgba(255,250,246,.88);
+      background:rgba(255,250,246,.94);
       border-bottom:1px solid var(--line);
     }
 
     .header-inner{
-      min-height:78px;
+      min-height:72px;
       display:flex;
       align-items:center;
       justify-content:space-between;
@@ -142,19 +142,6 @@
       background:transparent;
       color:var(--ink);
       border:1px solid var(--line);
-    }
-
-    .header-contacts{
-      display:flex;
-      align-items:center;
-      gap:10px;
-      flex-wrap:wrap;
-      justify-content:flex-end;
-    }
-
-    .header-contacts .button{
-      padding:12px 18px;
-      font-size:14px;
     }
 
     .hero{
@@ -542,38 +529,25 @@
       .section-head p{
         margin-top:12px;
       }
-
-      .header-contacts{
-        width:100%;
-        justify-content:flex-start;
-      }
     }
 
     @media (max-width: 700px){
       .header-inner{
         min-height:auto;
         align-items:flex-start;
+        padding:8px 0;
       }
 
       .nav{
         width:100%;
         order:3;
         font-size:13px;
-      }
-
-      .header-contacts{
-        width:100%;
-        flex-direction:column;
-        align-items:stretch;
-        order:2;
-      }
-
-      .header-contacts .button{
-        width:100%;
+        gap:14px;
+        padding-top:2px;
       }
 
       .hero{
-        padding:24px 0 16px;
+        padding:20px 0 16px;
       }
 
       .hero-content,
@@ -621,18 +595,6 @@
         <a href="#about">О проекте</a>
         <a href="#collection">Коллекция</a>
       </nav>
-
-      <div class="header-contacts">
-        <a class="button primary" href="https://t.me/Daniela_Shandlorenko" target="_blank" rel="noopener">
-          Telegram
-        </a>
-        <a class="button secondary" href="https://wa.me/79643326432" target="_blank" rel="noopener">
-          WhatsApp
-        </a>
-        <a class="button ghost" href="https://max.ru/u/f9LHodD0cOK-sop0otRrfp32S8xnt-ja1GlOT0uPg0X7i45eedzNLAfeyg4" target="_blank" rel="noopener">
-          MAX
-        </a>
-      </div>
     </div>
   </header>
 
@@ -696,7 +658,7 @@
           <div class="section-head">
             <div>
               <div class="eyebrow">о проекте</div>
-              <h2>Это не случайные вещи, а <em>спутники состояния</em></h2>
+              <h2>Это <em>ваши спутники состояния</em></h2>
             </div>
             <p>
               Мне важно, чтобы человек выбирал своего Хранителя осознанно:
@@ -708,7 +670,7 @@
           <div class="about-grid">
             <div class="about-item">
               <strong>Личный смысл</strong>
-              <p>Каждый предмет — не просто мерч, а способ оставить рядом с собой нужное настроение, образ и внутреннюю опору.</p>
+              <p>Каждый предмет — это способ оставить рядом с собой нужное настроение, образ и внутреннюю опору.</p>
             </div>
 
             <div class="about-item">
