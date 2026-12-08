@@ -121,6 +121,7 @@
       font-weight:700;
       transition:.2s ease;
       cursor:pointer;
+      text-align:center;
     }
 
     .button:hover{transform:translateY(-2px)}
@@ -141,6 +142,19 @@
       background:transparent;
       color:var(--ink);
       border:1px solid var(--line);
+    }
+
+    .header-contacts{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      flex-wrap:wrap;
+      justify-content:flex-end;
+    }
+
+    .header-contacts .button{
+      padding:12px 18px;
+      font-size:14px;
     }
 
     .hero{
@@ -528,6 +542,11 @@
       .section-head p{
         margin-top:12px;
       }
+
+      .header-contacts{
+        width:100%;
+        justify-content:flex-start;
+      }
     }
 
     @media (max-width: 700px){
@@ -540,6 +559,17 @@
         width:100%;
         order:3;
         font-size:13px;
+      }
+
+      .header-contacts{
+        width:100%;
+        flex-direction:column;
+        align-items:stretch;
+        order:2;
+      }
+
+      .header-contacts .button{
+        width:100%;
       }
 
       .hero{
@@ -582,7 +612,7 @@
         <div class="brand-mark">DS</div>
         <div class="brand-text">
           <strong>Даниэла Шандлоренко</strong>
-          <span>психолог, арт-терапевт, преподаватель психологии</span>
+          <span>психолог, арт-терапевт, преподаватель психологии, автор книги «Управление жизнью»</span>
         </div>
       </a>
 
@@ -592,7 +622,7 @@
         <a href="#collection">Коллекция</a>
       </nav>
 
-      <div class="hero-actions" style="margin:0;">
+      <div class="header-contacts">
         <a class="button primary" href="https://t.me/Daniela_Shandlorenko" target="_blank" rel="noopener">
           Telegram
         </a>
