@@ -128,6 +128,7 @@
       font-weight:700;
       transition:.2s ease;
       cursor:pointer;
+      text-align:center;
     }
 
     .top-button:hover,
@@ -150,6 +151,19 @@
       background:transparent;
       color:var(--ink);
       border:1px solid var(--line);
+    }
+
+    .header-contacts{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      flex-wrap:wrap;
+      justify-content:flex-end;
+    }
+
+    .header-contacts .button{
+      padding:12px 18px;
+      font-size:14px;
     }
 
     .hero{
@@ -423,6 +437,11 @@
 
     .list strong{color:var(--ink)}
 
+    .list a{
+      text-decoration:underline;
+      text-underline-offset:3px;
+    }
+
     .price-box{
       margin-top:18px;
       background:var(--warm);
@@ -517,6 +536,10 @@
         order:3;
         padding-top:4px;
       }
+      .header-contacts{
+        width:100%;
+        justify-content:flex-start;
+      }
     }
 
     @media (max-width: 640px){
@@ -533,10 +556,13 @@
         min-height:320px;
         border-radius:24px;
       }
-      .hero-actions{
+      .hero-actions,
+      .header-contacts{
         flex-direction:column;
+        align-items:stretch;
       }
-      .button{
+      .button,
+      .header-contacts .button{
         width:100%;
       }
       .about-grid,
@@ -564,7 +590,7 @@
         <div class="brand-mark">DS</div>
         <div class="brand-text">
           <strong>Даниэла Шандлоренко</strong>
-          <span>психолог, арт-терапевт, преподаватель психологии</span>
+          <span>психолог, арт-терапевт, преподаватель психологии, автор книги «Управление жизнью»</span>
         </div>
       </a>
 
@@ -575,7 +601,7 @@
         <a href="check.html">Проверить себя</a>
       </nav>
 
-      <div class="hero-actions" style="margin:0;">
+      <div class="header-contacts">
         <a class="button primary" href="https://t.me/Daniela_Shandlorenko" target="_blank" rel="noopener">
           Telegram
         </a>
